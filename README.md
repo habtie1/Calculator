@@ -18,7 +18,7 @@ A professional, responsive, accessible calculator built with semantic HTML, mode
 ### File Structure
 
 ```
-Calculater Py/
+Calculater/
 ├─ index.html      # Markup only; links style.css and script.js
 ├─ style.css       # Themes, layout, animations, responsive rules
 └─ script.js       # Calculator logic, keyboard input, theme toggle, interactive bg
